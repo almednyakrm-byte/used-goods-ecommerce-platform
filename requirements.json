@@ -1,0 +1,46 @@
+{
+  "project_name": "منصة تسويق إلكترونية للسلع المستعملة مع نظام دفع آمن",
+  "project_type": "ecommerce",
+  "color_palette": "orange-500 and gray-200",
+  "modules": [
+    "products",
+    "users",
+    "orders"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_products",
+    "product_details",
+    "cart",
+    "checkout",
+    "order_history"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "list_products",
+      "product_details"
+    ],
+    "user": [
+      "index",
+      "list_products",
+      "product_details",
+      "cart",
+      "checkout",
+      "order_history"
+    ],
+    "admin": [
+      "index",
+      "list_products",
+      "product_details",
+      "cart",
+      "checkout",
+      "order_history",
+      "manage_products",
+      "manage_users",
+      "manage_orders"
+    ]
+  }
+}
